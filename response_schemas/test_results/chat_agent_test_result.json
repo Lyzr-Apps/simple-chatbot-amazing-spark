@@ -1,0 +1,25 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "6964c06cee6d749fb303ae7d",
+  "test_message": "What are some tips for staying productive while working from home?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-12T09:36:26.238206",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message": "Staying productive while working from home can be challenging, but a few strategies can really help! Here are some tips:\n\n1. Set up a dedicated workspace: Having a specific area for work helps create a mental boundary between work and home life.\n2. Stick to a schedule: Try to start and finish your work at the same time every day to maintain a routine.\n3. Take regular breaks: Short breaks can actually boost your focus and productivity.\n4. Limit distractions: If possible, minimize personal phone use, social media, and other distractions during work hours.\n5. Set daily goals: Make a to-do list so you can prioritize tasks and track your progress.\n6. Stay connected: Use video calls or messaging apps to catch up with colleagues and reduce feelings of isolation.\n7. Move around: Incorporate a bit of movement or stretching into your routine to stay energized.\n\nWould you like more tips tailored to your specific work situation or type of job?",
+      "suggestions": [
+        "Do you work from home full-time or just occasionally?",
+        "What kind of job or tasks do you usually do from home?"
+      ],
+      "context_retained": true
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-11T13:59:04Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"Staying productive while working from home can be challenging, but a few strategies can really help! Here are some tips:\\n\\n1. Set up a dedicated workspace: Having a specific area for work helps create a mental boundary between work and home life.\\n2. Stick to a schedule: Try to start and finish your work at the same time every day to maintain a routine.\\n3. Take regular breaks: Short breaks can actually boost your focus and productivity.\\n4. Limit distractions: If possible, minimize personal phone use, social media, and other distractions during work hours.\\n5. Set daily goals: Make a to-do list so you can prioritize tasks and track your progress.\\n6. Stay connected: Use video calls or messaging apps to catch up with colleagues and reduce feelings of isolation.\\n7. Move around: Incorporate a bit of movement or stretching into your routine to stay energized.\\n\\nWould you like more tips tailored to your specific work situation or type of job?\",\n    \"suggestions\": [\"Do you work from home full-time or just occasionally?\", \"What kind of job or tasks do you usually do from home?\"],\n    \"context_retained\": true\n  },\n  \"metadata\": {\n    \"agent_name\": \"Chat Agent\",\n    \"timestamp\": \"2024-06-11T13:59:04Z\"\n  }\n}"
+}

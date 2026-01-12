@@ -1,0 +1,53 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "6964c06cee6d749fb303ae7d",
+  "agent_purpose": "assistant",
+  "description": "Conversational assistant that provides helpful responses with suggestions for follow-up questions. Returns structured responses with message content, optional suggestions array, and context retention flag.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "message": "string",
+      "suggestions": [
+        "string"
+      ],
+      "context_retained": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "message": "Hello! I'm here to help. Let me know what you'd like to talk about or if you have any questions.",
+      "suggestions": [
+        "What topics are you interested in?",
+        "How can I assist you today?"
+      ],
+      "context_retained": true
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-18T07:31:05Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T09:36:41.915927",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "message": "Hello! I'm here to help. Let me know what you'd like to talk about or if you have any questions.",
+      "suggestions": [
+        "What topics are you interested in?",
+        "How can I assist you today?"
+      ],
+      "context_retained": true
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-18T07:31:05Z"
+    }
+  }
+}

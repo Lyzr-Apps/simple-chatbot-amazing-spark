@@ -1,0 +1,48 @@
+{
+  "workflow_name": "General Chatbot",
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-12",
+  "agents": [
+    {
+      "agent_id": "6964c06cee6d749fb303ae7d",
+      "agent_name": "Chat Agent",
+      "agent_type": "Single",
+      "status": "created",
+      "response_schema": "response_schemas/chat_agent_response.json"
+    }
+  ],
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "chat_agent",
+        "type": "Agent",
+        "label": "Chat Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6964c06cee6d749fb303ae7d"
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "chat_agent"
+      },
+      {
+        "source": "chat_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "completion_status": "complete"
+}
